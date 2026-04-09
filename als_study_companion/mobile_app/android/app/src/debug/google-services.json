@@ -1,0 +1,55 @@
+{
+  "project_info": {
+    "project_number": "1032414506009",
+    "project_id": "alsa-77cd7",
+    "storage_bucket": "alsa-77cd7.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1032414506009:android:e1a3eedc6f24b6f4c94e88",
+        "android_client_info": {
+          "package_name": "com.als.mobile_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1032414506009-d2u43akrlpci76l1m8m691hlk0n103nk.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.als.mobile_app",
+            "certificate_hash": "8fdaf3be57a66b8c5c66c0f51a15e675f56bc9ba"
+          }
+        },
+        {
+          "client_id": "1032414506009-emr6i9v0hoi6hujc8hg2hs8b1eltbbpt.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.als.mobile_app",
+            "certificate_hash": "d9ec13ceb506178d08364951fc98a0cf662c7cea"
+          }
+        },
+        {
+          "client_id": "1032414506009-758g9ilai80marjdmg9d8cu0jkebdl3t.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAiILsbdzJb7DaJ068m3OYyXCuqwwBdPw8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1032414506009-758g9ilai80marjdmg9d8cu0jkebdl3t.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
