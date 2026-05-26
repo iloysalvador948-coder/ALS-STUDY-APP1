@@ -183,6 +183,7 @@ class DatabaseHelper {
         title TEXT NOT NULL,
         description TEXT,
         lesson_id TEXT,
+        location TEXT,
         scheduled_at TEXT NOT NULL,
         duration_minutes INTEGER DEFAULT 60,
         student_ids TEXT,
@@ -582,6 +583,16 @@ class DatabaseHelper {
         ''');
       } catch (e) {
         debugPrint('Migration v11 (quiz_results) failed: $e');
+      }
+    }
+    if (oldVersion < 12) {
+      // Add location column to sessions table
+      try {
+        await db.execute(
+          'ALTER TABLE ${DbConstants.tableSessions} ADD COLUMN location TEXT',
+        );
+      } catch (e) {
+        debugPrint('Migration v12 (sessions location) failed: $e');
       }
     }
   }

@@ -84,10 +84,15 @@ class _TeacherSessionCreateViewState extends State<TeacherSessionCreateView> {
     );
 
     final success = await sessionVm.createSession(session);
+
     if (success && mounted) {
       Navigator.of(context).pop();
       ScaffoldMessenger.of(context).showSnackBar(
         const SnackBar(content: Text('Session scheduled successfully')),
+      );
+    } else if (mounted && sessionVm.errorMessage != null) {
+      ScaffoldMessenger.of(context).showSnackBar(
+        SnackBar(content: Text('Error: ${sessionVm.errorMessage}')),
       );
     }
   }

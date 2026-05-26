@@ -1,3 +1,4 @@
+import 'package:flutter/foundation.dart';
 import 'package:shared_core/shared_core.dart';
 import 'package:supabase_flutter/supabase_flutter.dart';
 import '../../core/database/database_helper.dart';
@@ -29,13 +30,13 @@ class SessionRepository {
 
   Future<void> createSession(SessionModel session) async {
     final map = session.toMap();
-    map['syncStatus'] = 'pendingUpload';
+    map['sync_status'] = 'pendingUpload';
     await _db.insert(DbConstants.tableSessions, map);
   }
 
   Future<void> updateSession(SessionModel session) async {
     final map = session.toMap();
-    map['syncStatus'] = 'pendingUpload';
+    map['sync_status'] = 'pendingUpload';
     await _db.update(DbConstants.tableSessions, map, session.id);
   }
 
@@ -51,7 +52,7 @@ class SessionRepository {
     if (session != null) {
       final updated = Map<String, dynamic>.from(session);
       updated['is_completed'] = 1;
-      updated['syncStatus'] = 'pendingUpload';
+      updated['sync_status'] = 'pendingUpload';
       updated['updated_at'] = DateTime.now().toIso8601String();
       await _db.update(DbConstants.tableSessions, updated, id);
     }
